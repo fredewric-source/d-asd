@@ -3074,43 +3074,5 @@ footer.js-footer .footer-legal {
 }
 .powered-by-logo { display: none !important; }
 
-/* variações de cor com foto: miniaturas certinhas */
-#single-product .js-product-variants .btn-variant {
-  width: 52px !important;
-  height: 52px !important;
-  min-width: 52px !important;
-  padding: 0 !important;
-  margin: 0 6px 6px 0 !important;
-  overflow: hidden !important;
-  position: relative;
-  display: inline-block;
-  vertical-align: top;
-}
 
-#single-product .js-product-variants .btn-variant .btn-variant-content {
-  display: block !important;
-  width: 100% !important;
-  height: 100% !important;
-  position: relative !important;
-  overflow: hidden !important;
-}
-
-#single-product .js-product-variants .btn-variant img,
-#single-product .js-product-variants .btn-variant .btn-variant-content img {
-  position: absolute !important;
-  inset: 0 !important;
-  width: 100% !important;
-  height: 100% !important;
-  max-width: 100% !important;
-  object-fit: cover !important;
-  border-radius: inherit;
-}
-
-/* só nos botões de cor: não afeta os de tamanho (P, M, G) */
-#single-product .js-product-variants .btn-variant:not(:has(img)) {
-  width: auto !important;
-  height: auto !important;
-  padding: revert !important;
-  overflow: visible !important;
-}
 
