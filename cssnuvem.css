@@ -1088,7 +1088,6 @@
 }
 #single-product .btn-variant.selected * {
   color:#fff!important;
-  background:transparent!important;
   opacity:1!important;
 }
 #single-product .btn-variant-no-stock {
@@ -2409,9 +2408,6 @@ footer.js-footer .powered-by-logo svg {
   }
 }
 
-}
-footer.js-footer .footer-legal .container::after {
-
 .home-circle-image {
     border-radius: 0% !important;
 }
@@ -3118,8 +3114,3 @@ footer.js-footer .footer-legal {
   overflow: visible !important;
 }
 
-@media (max-width: 767px) {
-  #single-product .js-product-variants .btn-variant:has(img) {
-    width: 44px !important;
-    height: 44px !important;
-    min-width:
