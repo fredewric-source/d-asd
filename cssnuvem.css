@@ -2840,8 +2840,8 @@ footer.js-footer .footer-legal .container::after {
 #single-product [data-store^="product-info-"] > div {
 	background:
 		linear-gradient(#1c1c1c, #1c1c1c) padding-box,
+		linear-gradient(135deg, #d10119 0%, #ff5a6e 45%, #3a3a3a 100%) border-box;
 }
-
 
 /* ---------- 2. PREÇO COLORIDO ---------- */
 #single-product #price_display {
