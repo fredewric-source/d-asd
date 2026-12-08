@@ -2421,3 +2421,677 @@ footer.js-footer .footer-legal .container::after {
   color: var(--couro);
 }
 
+.home-circle-image {
+    border-radius: 0% !important;
+}
+/* ==========================================================
+   PÁGINA DO CARRINHO ESCURA  (#shoppingCartPage)
+   Cole no FINAL do seu CSS.
+   Cores usadas:
+     fundo da página .... #2a2a2a
+     cartões ............ #1c1c1c
+     campos/opções ...... #2a2a2a
+     bordas ............. #3a3a3a
+     vermelho/destaque .. #d10119 / #ff4d6d
+     texto .............. #f1f1f1
+   ========================================================== */
+
+
+/* ---------- 1. Base e título da página ---------- */
+#shoppingCartPage {
+	color: #f1f1f1;
+}
+
+#shoppingCartPage .background-secondary {
+	background: #2a2a2a !important;
+}
+
+#shoppingCartPage .page-header h1,
+#shoppingCartPage .breadcrumbs,
+#shoppingCartPage .breadcrumbs .crumb,
+#shoppingCartPage .breadcrumbs .separator {
+	color: #f1f1f1 !important;
+}
+
+/* títulos das colunas (Produtos / Quantidade / Preço / Subtotal) */
+#shoppingCartPage .cart-row.subtitle {
+	color: #b5b5b5;
+}
+
+
+/* ---------- 2. Lista de produtos ---------- */
+/* a caixa que envolve tudo fica transparente... */
+#shoppingCartPage .js-ajax-cart-list.card {
+	background: transparent !important;
+	border: 0 !important;
+	box-shadow: none !important;
+}
+
+/* ...e cada produto vira um cartão escuro com borda de degradê */
+#shoppingCartPage .cart-item {
+	margin-bottom: 10px;
+	border: 1.5px solid transparent !important;
+	border-radius: 14px;
+	background:
+		linear-gradient(#1c1c1c, #1c1c1c) padding-box,
+		linear-gradient(135deg, #d10119 0%, #ff5a6e 45%, #3a3a3a 100%) border-box !important;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, .35);
+}
+
+#shoppingCartPage .cart-item-image-col {
+	overflow: hidden;
+	border-radius: 10px;
+	border: 1.5px solid #5a2b33;
+}
+
+#shoppingCartPage .cart-item-name {
+	color: #f1f1f1 !important;
+	font-weight: 700;
+}
+
+/* variação do produto, ex.: (36) ou (preto, P) */
+#shoppingCartPage .cart-item-name .font-small {
+	display: inline-block;
+	padding: 0 6px;
+	border-radius: 999px;
+	background: #3a1118;
+	color: #ff8fa0;
+	font-weight: 800;
+}
+
+
+/* ---------- 3. Quantidade (- 1 +) ---------- */
+#shoppingCartPage .cart-item .form-quantity {
+	overflow: hidden;
+	border: 1.5px solid #3a3a3a;
+	border-radius: 999px;
+	background: #1c1c1c;
+}
+
+#shoppingCartPage .cart-item .form-quantity .form-control {
+	border: 0 !important;
+	background: transparent !important;
+	color: #fff !important;
+	font-weight: 800;
+}
+
+#shoppingCartPage .cart-item .form-quantity-icon svg {
+	fill: #ff4d6d !important;
+}
+
+
+/* ---------- 4. Preços do item ---------- */
+#shoppingCartPage .js-cart-item-unit-price {
+	color: #f1f1f1;
+}
+
+#shoppingCartPage .js-cart-item-subtotal {
+	color: #ff4d6d !important;
+	font-weight: 800;
+}
+
+#shoppingCartPage .js-cart-item-subtotal-compare-price {
+	color: #8c8c8c !important;
+	text-decoration: line-through;
+}
+
+/* selo de desconto (-19%) */
+#shoppingCartPage .js-cart-item-subtotal-compare-price-container .text-accent {
+	display: inline-block;
+	margin-right: 4px;
+	padding: 1px 6px;
+	border-radius: 999px;
+	background: linear-gradient(135deg, #d10119, #ff3b52);
+	color: #fff !important;
+}
+
+
+/* ---------- 5. Botão de remover (lixeira) ---------- */
+#shoppingCartPage .cart-item-delete .btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	padding: 0 !important;
+	border-radius: 50%;
+	background: #3a1118 !important;
+	transition: background .2s ease, transform .2s ease;
+}
+
+#shoppingCartPage .cart-item-delete .btn svg {
+	fill: #ff4d6d !important;
+	color: #ff4d6d !important;
+}
+
+#shoppingCartPage .cart-item-delete .btn:hover {
+	background: #d10119 !important;
+	transform: scale(1.08);
+}
+
+#shoppingCartPage .cart-item-delete .btn:hover svg {
+	fill: #fff !important;
+	color: #fff !important;
+}
+
+
+/* ---------- 6. Frete e entrega ---------- */
+#shoppingCartPage .cart-fulfillment-info {
+	padding: 16px;
+	border: 1px solid #3a3a3a;
+	border-radius: 14px;
+	background: #1c1c1c;
+	color: #f1f1f1;
+}
+
+#shoppingCartPage .cart-fulfillment-info .btn-link {
+	color: #ff4d6d !important;
+}
+
+/* opções de entrega (FRETE, SEDEX...) */
+#shoppingCartPage .radio-button-item.card {
+	border: 1.5px solid #3a3a3a !important;
+	border-radius: 12px !important;
+	background: #2a2a2a !important;
+	color: #f1f1f1;
+	box-shadow: none !important;
+}
+
+#shoppingCartPage .radio-button-icon.checked {
+	background-color: #d10119 !important;
+	border-color: #d10119 !important;
+}
+
+/* campo de CEP e de cupom */
+#shoppingCartPage .form-control {
+	border: 1.5px solid #3a3a3a !important;
+	border-radius: 10px !important;
+	background: #2a2a2a !important;
+	color: #f1f1f1 !important;
+}
+
+#shoppingCartPage .form-control:focus {
+	border-color: #d10119 !important;
+}
+
+/* botões "Calcular" e "Aplicar" */
+#shoppingCartPage .js-calculate-shipping,
+#shoppingCartPage .js-apply-coupon {
+	border: 0 !important;
+	border-radius: 10px !important;
+	background: linear-gradient(135deg, #d10119, #ff3b52) !important;
+	color: #fff !important;
+	font-weight: 700;
+}
+
+/* avisos de erro */
+#shoppingCartPage .alert {
+	border: 1px solid #7a1d2b;
+	background: #3a1118;
+	color: #ffd3d9;
+}
+
+
+/* ---------- 7. Cupom de desconto ---------- */
+#shoppingCartPage [data-store="coupon-input"] {
+	padding: 12px;
+	border: 1.5px dashed #d10119;
+	border-radius: 14px;
+	background: #1c1c1c;
+	color: #f1f1f1;
+}
+
+#shoppingCartPage [data-store="coupon-input"] svg {
+	fill: #ff4d6d !important;
+}
+
+#shoppingCartPage .divider {
+	border-color: #3a3a3a !important;
+	background: #3a3a3a !important;
+}
+
+
+/* ---------- 8. Resumo e totais ---------- */
+/* o cartão externo do resumo... */
+#shoppingCartPage #cart-sticky-summary > .cart-totals-container {
+	padding: 14px;
+	border: 1px solid #3a3a3a;
+	border-radius: 14px;
+	background: #1c1c1c;
+	color: #f1f1f1;
+}
+
+/* ...e o interno fica sem caixa, para não duplicar a borda */
+#shoppingCartPage .cart-totals-container .cart-totals-container {
+	padding: 0;
+	border: 0;
+	background: transparent;
+	box-shadow: none;
+}
+
+#shoppingCartPage .cart-subtotal,
+#shoppingCartPage .cart-shipping-costs-container {
+	color: #cfcfcf !important;
+}
+
+#shoppingCartPage .cart-total {
+	padding-top: 10px;
+	border-top: 1.5px dashed #5a2b33;
+	color: #f1f1f1;
+}
+
+#shoppingCartPage .cart-total-price {
+	color: #ff4d6d !important;
+	font-weight: 800;
+}
+
+/* etiqueta "Pague no Pix e ganhe 5% OFF" */
+#shoppingCartPage .cart-total-price::after {
+	content: "❖ Pague no Pix e ganhe 5% OFF";
+	display: block;
+	width: fit-content;
+	margin: 8px 0 0 auto;
+	padding: 3px 12px;
+	border: 1px solid #7a1d2b;
+	border-radius: 999px;
+	background: #3a1118;
+	color: #ffd3d9;
+	font-size: 11px;
+	font-weight: 700;
+}
+
+#shoppingCartPage .cart-installments {
+	color: #b5b5b5;
+}
+
+
+/* ---------- 9. Botão "Iniciar Compra" e link final ---------- */
+#shoppingCartPage #go-to-checkout {
+	height: 54px;
+	border: 0 !important;
+	border-radius: 14px !important;
+	background: linear-gradient(135deg, #d10119 0%, #ff3b52 100%) !important;
+	color: #fff !important;
+	font-size: 15px !important;
+	font-weight: 800 !important;
+	letter-spacing: .8px;
+	text-transform: uppercase;
+	box-shadow: 0 10px 24px rgba(209, 1, 25, .4) !important;
+	transition: transform .2s ease, filter .2s ease;
+}
+
+#shoppingCartPage #go-to-checkout:hover {
+	filter: brightness(1.08);
+	transform: translateY(-2px);
+}
+
+#shoppingCartPage .btn-link {
+	color: #f1f1f1;
+}
+/* ==========================================================
+   QUICKSHOP (COMPRA RÁPIDA) ESCURO  (#quickshop-modal)
+   Cole no FINAL do seu CSS.
+   Cores usadas:
+     fundo .............. #2a2a2a
+     cartões/campos ..... #1c1c1c
+     bordas ............. #3a3a3a
+     vermelho/destaque .. #d10119 / #ff4d6d
+     texto .............. #f1f1f1
+   ========================================================== */
+
+
+/* ---------- 1. Fundo da janela ---------- */
+/* escurece a tela de trás (antes ficava esbranquiçada) */
+.modal-overlay {
+	background-color: rgba(0, 0, 0, .7) !important;
+}
+
+#quickshop-modal,
+#quickshop-modal .modal-body,
+#quickshop-modal .js-quickshop-modal-shell,
+#quickshop-modal .js-item-product {
+	background: #2a2a2a !important;
+	color: #f1f1f1;
+}
+
+#quickshop-modal .modal-body {
+	box-shadow: 0 20px 50px rgba(0, 0, 0, .6) !important;
+}
+
+
+/* ---------- 2. Botão de fechar (X) ---------- */
+#quickshop-modal .modal-floating-close svg,
+#quickshop-modal .modal-close svg {
+	background: #d10119;
+	fill: #fff !important;
+	color: #fff !important;
+}
+
+
+/* ---------- 3. Foto do produto ---------- */
+#quickshop-modal .quickshop-image-container {
+	background:
+		linear-gradient(#1c1c1c, #1c1c1c) padding-box,
+		linear-gradient(135deg, #d10119 0%, #ff5a6e 45%, #3a3a3a 100%) border-box !important;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, .4);
+}
+
+
+/* ---------- 4. Nome e preço ---------- */
+#quickshop-modal .js-item-name.h3 {
+	color: #f1f1f1 !important;
+}
+
+#quickshop-modal .js-price-display {
+	color: #ff4d6d !important;
+}
+
+#quickshop-modal .js-compare-price-display {
+	color: #8c8c8c !important;
+}
+
+/* etiqueta "Pague no Pix e ganhe 5% OFF" */
+#quickshop-modal .item-price-container::after {
+	background: #3a1118;
+	border-color: #7a1d2b;
+	color: #ffd3d9;
+}
+
+
+/* ---------- 5. Tamanho / variações ---------- */
+#quickshop-modal .form-label {
+	color: #b5b5b5;
+}
+
+#quickshop-modal .js-insta-variation-label {
+	color: #ff4d6d;
+}
+
+/* botões de tamanho (o selecionado continua vermelho) */
+#quickshop-modal .btn-variant {
+	background: #1c1c1c !important;
+	border: 1.5px solid #3a3a3a !important;
+	color: #f1f1f1 !important;
+}
+
+#quickshop-modal .btn-variant:hover {
+	border-color: #d10119 !important;
+}
+
+
+/* ---------- 6. Quantidade ---------- */
+#quickshop-modal .form-quantity {
+	background: #1c1c1c !important;
+	border: 1.5px solid #3a3a3a !important;
+}
+
+#quickshop-modal .form-quantity .form-control {
+	color: #fff !important;
+}
+
+#quickshop-modal .form-quantity-icon svg {
+	fill: #ff4d6d !important;
+}
+/* ==========================================================
+   PÁGINA DO PRODUTO ESTILIZADA  (#single-product)
+   Cole no FINAL do seu CSS.
+   Cores usadas:
+     fundo da página .... #2a2a2a
+     cartões ............ #1c1c1c  /  linhas alternadas #242424
+     bordas ............. #3a3a3a
+     vermelho/destaque .. #d10119 / #ff4d6d
+     vinho (etiquetas) .. #3a1118
+     texto .............. #f1f1f1  /  texto suave #b5b5b5
+   ========================================================== */
+
+
+/* ---------- 1. Cartão que envolve as informações ---------- */
+#single-product [data-store^="product-info-"] > div {
+	background:
+		linear-gradient(#1c1c1c, #1c1c1c) padding-box,
+}
+
+
+/* ---------- 2. PREÇO COLORIDO ---------- */
+#single-product #price_display {
+	color: #ff4d6d !important;
+	text-shadow: 0 0 18px rgba(255, 77, 109, .35);
+}
+
+/* preço antigo, riscado */
+#single-product .js-compare-price-display {
+	color: #8c8c8c !important;
+}
+
+/* parcelamento: "18 x de R$12,27" */
+#single-product .product-installment-amount,
+#single-product .product-installment-value {
+	color: #ff8fa0;
+	font-weight: 800;
+}
+
+/* "5% de desconto pagando com Pix" */
+#single-product .js-product-discount-container .text-accent {
+	color: #ff4d6d !important;
+	font-weight: 800;
+}
+
+#single-product #btn-installments {
+	color: #ff4d6d !important;
+}
+
+
+/* ---------- 3. Tamanhos (botões maiores e mais bonitos) ---------- */
+
+
+#single-product .btn-variant:hover {
+	border-color: #d10119 !important;
+	transform: translateY(-2px);
+}
+
+/* o tamanho escolhido continua vermelho, com brilho */
+#single-product .btn-variant.selected {
+	box-shadow: 0 6px 16px rgba(209, 1, 25, .45) !important;
+}
+
+
+/* ---------- 4. Quantidade e estoque ---------- */
+#single-product .form-quantity {
+	border: 1.5px solid #3a3a3a;
+}
+
+/* "em estoque" */
+#single-product .js-quantity + .font-small,
+#single-product .js-quantity .font-small {
+	color: #b5b5b5;
+}
+
+
+/* ---------- 5. Descrição do produto (card claro vira escuro) ---------- */
+/* Essas regras trocam as cores que estão escritas direto no HTML da descrição. */
+
+/* fundos claros -> escuros */
+[data-store^="product-description-"] .user-content [style*="background: #fff5ee"],
+[data-store^="product-description-"] .user-content [style*="background: #ffe9e6"],
+[data-store^="product-description-"] .user-content [style*="background: #fff;"] {
+	background: #1c1c1c !important;
+}
+
+[data-store^="product-description-"] .user-content [style*="background: #fae8da"] {
+	background: #242424 !important;
+}
+
+
+/* textos escuros -> claros */
+[data-store^="product-description-"] .user-content [style*="color: #141414"] {
+	color: #f1f1f1 !important;
+}
+
+[data-store^="product-description-"] .user-content [style*="color: #6b5d54"] {
+	color: #b5b5b5 !important;
+}
+
+/* vermelho escuro -> vermelho vivo, legível no escuro */
+[data-store^="product-description-"] .user-content [style*="color: #d9001d"] {
+	color: #ff4d6d !important;
+}
+
+
+/* ---------- 6. Celular ---------- */
+@media (max-width: 767px) {
+	#single-product [data-store^="product-info-"] > div {
+		padding: 16px !important;
+	}
+}
+
+.js-product-discount-container { 
+           display: none !important;
+}
+/* ===== RODAPÉ FRONTERA ===== */
+footer.js-footer {
+  --verm: #d9102f;
+  --vinho: #a80a2c;
+  --couro: #fbe9db;
+  --cinza: #bdb3b0;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at top, #2b0a10 0, #050505 60%) !important;
+  color: var(--couro) !important;
+  padding-top: 38px;
+  border-top: 4px solid var(--vinho);
+}
+
+/* Luzinhas de Natal, como no topo (apague este bloco depois do Natal) */
+footer.js-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 22px;
+  background:
+    radial-gradient(circle at 15px 11px, #ffc21c 4px, rgba(255,194,28,.35) 6px, transparent 11px),
+    radial-gradient(circle at 63px 14px, #22d36b 4px, rgba(34,211,107,.35) 6px, transparent 11px),
+    radial-gradient(circle at 111px 11px, #27b4ff 4px, rgba(39,180,255,.35) 6px, transparent 11px),
+    radial-gradient(circle at 159px 14px, #ff3b4e 4px, rgba(255,59,78,.35) 6px, transparent 11px);
+  background-size: 192px 22px;
+  pointer-events: none;
+}
+
+footer.js-footer a,
+footer.js-footer span,
+footer.js-footer div { color: inherit; }
+
+/* Títulos das colunas */
+footer.js-footer .font-small.text-uppercase {
+  color: #fff !important;
+  font-size: 15px !important;
+  letter-spacing: .04em;
+}
+footer.js-footer .font-small.text-uppercase::after {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 3px;
+  margin-top: 8px;
+  border-radius: 3px;
+  background: var(--verm);
+}
+
+/* Links */
+footer.js-footer .footer-menu-item { margin-bottom: 9px; }
+footer.js-footer .footer-menu-link {
+  color: var(--cinza) !important;
+  transition: color .2s;
+}
+footer.js-footer .footer-menu-link:hover { color: #ff4d6a !important; }
+footer.js-footer a:focus-visible { outline: 2px solid var(--couro); outline-offset: 3px; }
+
+/* Botão do WhatsApp (o texto substitui o número) */
+footer.js-footer .contact-link {
+  display: inline-block;
+  padding: 11px 22px;
+  border-radius: 10px;
+  background: #1fa855;
+  color: #fff !important;
+  font-size: 0;
+  font-weight: 700;
+}
+footer.js-footer .contact-link::before {
+  content: "Chamar no WhatsApp";
+  font-size: 13px;
+}
+
+/* Newsletter */
+footer.js-footer .newsletter {
+  padding: 0 18px 18px;
+  border: 1px solid var(--vinho);
+  border-radius: 16px;
+  background: rgba(217,16,47,.08);
+  box-shadow: 0 0 35px rgba(217,16,47,.25);
+}
+footer.js-footer .newsletter::after {
+  content: "Receba ofertas e novidades no seu e-mail.";
+  display: block;
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--cinza);
+}
+footer.js-footer .newsletter .form-control {
+  height: 44px;
+  border: 1px solid #5a2530 !important;
+  border-radius: 10px !important;
+  background: #111 !important;
+  color: #fff !important;
+}
+footer.js-footer .newsletter .form-control:focus { border-color: var(--verm) !important; }
+footer.js-footer .newsletter .btn-primary {
+  height: 44px;
+  border: 0 !important;
+  border-radius: 10px !important;
+  background: linear-gradient(90deg, #d0021b, #ff3150) !important;
+  color: #fff !important;
+  font-weight: 700;
+}
+
+/* Pagamentos */
+footer.js-footer .divider {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--verm), transparent);
+}
+footer.js-footer .footer-payments-shipping-logos { text-align: center; }
+footer.js-footer .footer-payments-shipping-logos img {
+  margin: 3px;
+  padding: 3px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+/* Faixa final */
+footer.js-footer .footer-legal {
+  background: #000 !important;
+  color: var(--cinza) !important;
+  padding: 14px 0 80px; /* espaço para o WhatsApp flutuante */
+}
+footer.js-footer .powered-by-logo svg { fill: var(--cinza); }
+footer.js-footer .footer-legal .container::after {
+  content: "Criado por FREDDY";
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--couro);
+}
+
+@media (min-width: 768px) {
+  footer.js-footer .col-md { padding-left: 18px; padding-right: 18px; }
+  footer.js-footer .footer-legal { padding-bottom: 18px; }
+}
+@media (max-width: 767px) {
+  footer.js-footer .js-accordion-container { border-bottom: 1px solid #2c1a1d; }
+  footer.js-footer .newsletter { margin-top: 18px; }
+  footer.js-footer .icon-inline { fill: var(--couro); }
+}
+.powered-by-logo { display: none !important; }
