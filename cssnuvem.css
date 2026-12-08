@@ -3095,6 +3095,7 @@ footer.js-footer .footer-legal .container::after {
   footer.js-footer .icon-inline { fill: var(--couro); }
 }
 .powered-by-logo { display: none !important; }
+
 /* ===== SELO FREDDY (cole no FINAL do cssnuvem.css) ===== */
 footer.js-footer .footer-legal .container::after {
   content: "";
