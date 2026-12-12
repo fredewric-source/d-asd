@@ -3073,4 +3073,12 @@ footer.js-footer .footer-legal {
 .powered-by-logo { display: none !important; }
 
 
-
+@media(prefers-reduced-motion:reduce) {
+  .js-head-main::before,
+  .js-head-main::after,
+  .head-logo-row::before,
+  .head-logo-row::after,
+  .section-adbar::after {
+    animation:none;
+  }
+}
