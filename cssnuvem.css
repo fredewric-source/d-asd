@@ -1997,133 +1997,7 @@
   color:#ffd3d9;
 }
 
-/* ========== 13. NATAL (neve, luzes e chapéu) ========== */
-html::before {
-  content:'';
-  position:fixed;
-  top:0;
-  left:0;
-  width:3.4px;
-  height:3.4px;
-  border-radius:50px;
-  background:transparent;
-  color:rgba(255,255,255,0.48);
-  pointer-events:none;
-  z-index:999;
-  box-shadow:525px 856px,525px -944px,2675px 856px,2675px -944px,2450px 576px,2450px -1224px,1812px 1727px,1812px -73px,734px 1623px,734px -177px,1794px 1654px,1794px -146px,1949px 375px,1949px -1425px,1918px 1080px,1918px -720px,816px 1614px,816px -186px,-137px 28px,-137px -1772px,1369px 1198px,1369px -602px,1603px 141px,1603px -1659px,443px 1625px,443px -175px,801px 476px,801px -1324px,2692px 86px,2692px -1714px,1639px 1512px,1639px -288px,1516px 1261px,1516px -539px,1659px 69px,1659px -1731px,1197px 1106px,1197px -694px,1887px 1421px,1887px -379px,324px 1328px,324px -472px,1359px 47px,1359px -1753px,484px 1517px,484px -283px,212px 255px,212px -1545px,-70px 928px,-70px -872px,509px 1130px,509px -670px,1254px 821px,1254px -979px,1835px 309px,1835px -1491px,615px 1362px,615px -438px,2px 962px,2px -838px,812px 152px,812px -1648px,658px 427px,658px -1373px,2609px 1644px,2609px -156px,2545px 1545px,2545px -255px,2228px 1494px,2228px -306px,140px 250px,140px -1550px,2144px 975px,2144px -825px,2139px 1693px,2139px -107px,1439px 411px,1439px -1389px,1247px 299px,1247px -1501px,2044px 838px,2044px -962px,1045px 747px,1045px -1053px,1698px 1026px,1698px -774px,1430px 651px,1430px -1149px,1834px 791px,1834px -1009px,938px 54px,938px -1746px,232px 325px,232px -1475px,2791px 1466px,2791px -334px,1881px 5px,1881px -1795px,1863px 143px,1863px -1657px,2104px 1227px,2104px -573px,1988px 454px,1988px -1346px,2190px 1247px,2190px -553px,1155px 1139px,1155px -661px,2400px 230px,2400px -1570px,590px 1371px,590px -429px,546px 1283px,546px -517px,1276px 1707px,1276px -93px,1211px 709px,1211px -1091px,2296px 627px,2296px -1173px,856px 211px,856px -1589px,540px 134px,540px -1666px,562px 1591px,562px -209px,1606px 767px,1606px -1033px,504px 1399px,504px -401px,0px 1384px,0px -416px,1978px 1347px,1978px -453px,839px 833px,839px -967px,518px 1519px,518px -281px,2268px 29px,2268px -1771px,1269px 1005px,1269px -795px,1923px 769px,1923px -1031px,2581px 506px,2581px -1294px,857px 332px,857px -1468px,2151px 141px,2151px -1659px,1649px 1649px,1649px -151px,1518px 1584px,1518px -216px,1829px 117px,1829px -1683px,1029px 106px,1029px -1694px,906px 1348px,906px -452px,1037px 71px,1037px -1729px,1568px 509px,1568px -1291px,548px 807px,548px -993px,134px 1782px,134px -18px,1234px 1321px,1234px -479px,448px 309px,448px -1491px,1811px 101px,1811px -1699px,883px 285px,883px -1515px,2513px 1076px,2513px -724px,1812px 57px,1812px -1743px,718px 1716px,718px -84px,1348px 1628px,1348px -172px,480px 755px,480px -1045px,2313px 1582px,2313px -218px,1595px 992px,1595px -808px,2230px 1739px,2230px -61px,1803px 630px,1803px -1170px,418px 1094px,418px -706px,2260px 565px,2260px -1235px,420px 1573px,420px -227px,-109px 783px,-109px -1017px,2656px 257px,2656px -1543px,2781px 48px,2781px -1752px,933px 1215px,933px -585px,1185px 1318px,1185px -482px,873px 1744px,873px -56px,2243px 862px,2243px -938px,903px 1399px,903px -401px,1511px 1539px,1511px -261px,417px 273px,417px -1527px,431px 194px,431px -1606px,1475px 192px,1475px -1608px,614px 51px,614px -1749px,2478px 915px,2478px -885px,426px 147px,426px -1653px,337px 1342px,337px -458px,1002px 259px,1002px -1541px,1095px 1103px,1095px -697px,1178px 811px,1178px -989px,1872px 449px,1872px -1351px,2394px 340px,2394px -1460px,593px 376px,593px -1424px,1397px 412px,1397px -1388px,2758px 1524px,2758px -276px,2102px 1550px,2102px -250px,39px 1236px,39px -564px,2761px 1033px,2761px -767px,82px 1619px,82px -181px,-118px 793px,-118px -1007px,1750px 1770px,1750px -30px,110px 814px,110px -986px,2172px 359px,2172px -1441px,2764px 477px,2764px -1323px,885px 1426px,885px -374px,2328px 642px,2328px -1158px,21px 501px,21px -1299px,1442px 319px,1442px -1481px,1117px 1487px,1117px -313px,1058px 1674px,1058px -126px,1910px 1644px,1910px -156px,2100px 1003px,2100px -797px;
-  animation:fy 46.6s linear infinite,a1 16.4s ease-in-out infinite alternate,b1 3.5s ease-in-out infinite alternate;
-}
-html::after {
-  content:'';
-  position:fixed;
-  top:0;
-  left:0;
-  width:4.6px;
-  height:4.6px;
-  border-radius:50px;
-  background:transparent;
-  color:rgba(255,255,255,0.62);
-  pointer-events:none;
-  z-index:999;
-  box-shadow:2196px 201px,2196px -1599px,2084px 1231px,2084px -569px,95px 1040px,95px -760px,2286px 1504px,2286px -296px,1176px 1058px,1176px -742px,1120px 597px,1120px -1203px,2714px 1279px,2714px -521px,2003px 1552px,2003px -248px,2146px 388px,2146px -1412px,111px 1262px,111px -538px,1184px 412px,1184px -1388px,1305px 133px,1305px -1667px,1152px 1347px,1152px -453px,1571px 220px,1571px -1580px,161px 1334px,161px -466px,150px 1283px,150px -517px,1685px 1034px,1685px -766px,2395px 40px,2395px -1760px,2634px 1320px,2634px -480px,2740px 906px,2740px -894px,1778px 1059px,1778px -741px,1951px 797px,1951px -1003px,1494px 144px,1494px -1656px,773px 51px,773px -1749px,49px 1354px,49px -446px,1627px 86px,1627px -1714px,861px 564px,861px -1236px,2734px 1207px,2734px -593px,1507px 1482px,1507px -318px,1599px 933px,1599px -867px,818px 817px,818px -983px,1428px 670px,1428px -1130px,1843px 466px,1843px -1334px,2437px 1340px,2437px -460px,199px 76px,199px -1724px,1814px 353px,1814px -1447px,1864px 763px,1864px -1037px,2787px 1238px,2787px -562px,734px 1596px,734px -204px,1692px 1283px,1692px -517px,2441px 1553px,2441px -247px,2387px 1368px,2387px -432px,2330px 1431px,2330px -369px,2647px 536px,2647px -1264px,854px 985px,854px -815px,1892px 790px,1892px -1010px,1103px 1258px,1103px -542px,1414px 1689px,1414px -111px,1997px 1456px,1997px -344px,-124px 331px,-124px -1469px,1130px 413px,1130px -1387px,1126px 1793px,1126px -7px,1452px 1467px,1452px -333px,445px 185px,445px -1615px,2116px 359px,2116px -1441px,175px 1069px,175px -731px,1089px 1269px,1089px -531px,1387px 1520px,1387px -280px,1743px 221px,1743px -1579px,531px 1441px,531px -359px,1624px 421px,1624px -1379px,2629px 686px,2629px -1114px,1373px 1313px,1373px -487px,2232px 1395px,2232px -405px,623px 534px,623px -1266px,185px 58px,185px -1742px,1169px 1054px,1169px -746px,891px 1731px,891px -69px,478px 1395px,478px -405px,1926px 409px,1926px -1391px,826px 1224px,826px -576px,2668px 568px,2668px -1232px,2783px 776px,2783px -1024px,493px 804px,493px -996px,1762px 822px,1762px -978px,1639px 943px,1639px -857px,2377px 1363px,2377px -437px;
-  animation:fy 33.1s linear infinite,a2 16.4s ease-in-out infinite alternate,b2 3.5s ease-in-out infinite alternate;
-}
-body::before {
-  content:'';
-  position:fixed;
-  top:0;
-  left:0;
-  width:6px;
-  height:6px;
-  border-radius:50px;
-  background:transparent;
-  color:rgba(255,255,255,0.77);
-  pointer-events:none;
-  z-index:999;
-  filter:drop-shadow(0 0 2px rgba(255,255,255,.6));
-  box-shadow:999px 1371px,999px -429px,564px 1367px,564px -433px,1425px 1273px,1425px -527px,965px 202px,965px -1598px,621px 440px,621px -1360px,-10px 718px,-10px -1082px,2428px 1786px,2428px -14px,2736px 753px,2736px -1047px,-73px 153px,-73px -1647px,1902px 1187px,1902px -613px,10px 815px,10px -985px,2339px 903px,2339px -897px,2718px 920px,2718px -880px,833px 15px,833px -1785px,2079px 302px,2079px -1498px,237px 632px,237px -1168px,629px 930px,629px -870px,1367px 6px,1367px -1794px,1365px 340px,1365px -1460px,402px 1168px,402px -632px,1620px 1084px,1620px -716px,51px 632px,51px -1168px,618px 854px,618px -946px,1500px 1130px,1500px -670px,850px 461px,850px -1339px,2204px 1643px,2204px -157px,2244px 957px,2244px -843px,-78px 1349px,-78px -451px,2234px 149px,2234px -1651px,179px 892px,179px -908px,2545px 385px,2545px -1415px,473px 122px,473px -1678px,1887px 1669px,1887px -131px,2006px 1242px,2006px -558px,2043px 1270px,2043px -530px,1862px 964px,1862px -836px,2632px 1638px,2632px -162px,2619px 692px,2619px -1108px,475px 552px,475px -1248px,478px 723px,478px -1077px,1029px 610px,1029px -1190px,2471px 1284px,2471px -516px,-113px 1652px,-113px -148px;
-  animation:fy 25.7s linear infinite,a3 16.4s ease-in-out infinite alternate,b3 3.5s ease-in-out infinite alternate;
-}
-body::after {
-  content:'';
-  position:fixed;
-  top:0;
-  bottom:0;
-  left:-300px;
-  width:3300px;
-  pointer-events:none;
-  z-index:999;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='900'%3E%3Cg fill='none' stroke='white' stroke-opacity='.8' stroke-width='.9' stroke-linecap='round'%3E%3CanimateTransform attributeName='transform' type='rotate' from='0 130 200' to='360 130 200' dur='24s' repeatCount='indefinite'/%3E%3Cpath d='M130.0 200.0L130.0 193.6M130.0 196.5L131.8 195.0M130.0 196.5L128.2 195.0M130.0 200.0L135.5 196.8M133.0 198.2L135.2 199.1M133.0 198.2L133.4 196.0M130.0 200.0L135.5 203.2M133.0 201.8L133.4 204.0M133.0 201.8L135.2 200.9M130.0 200.0L130.0 206.4M130.0 203.5L128.2 205.0M130.0 203.5L131.8 205.0M130.0 200.0L124.5 203.2M127.0 201.8L124.8 200.9M127.0 201.8L126.6 204.0M130.0 200.0L124.5 196.8M127.0 198.2L126.6 196.0M127.0 198.2L124.8 199.1'/%3E%3C/g%3E%3Cg fill='none' stroke='white' stroke-opacity='.8' stroke-width='.9' stroke-linecap='round'%3E%3CanimateTransform attributeName='transform' type='rotate' from='360 390 640' to='0 390 640' dur='31s' repeatCount='indefinite'/%3E%3Cpath d='M390.0 640.0L390.0 633.6M390.0 636.5L391.8 635.0M390.0 636.5L388.2 635.0M390.0 640.0L395.5 636.8M393.0 638.2L395.2 639.1M393.0 638.2L393.4 636.0M390.0 640.0L395.5 643.2M393.0 641.8L393.4 644.0M393.0 641.8L395.2 640.9M390.0 640.0L390.0 646.4M390.0 643.5L388.2 645.0M390.0 643.5L391.8 645.0M390.0 640.0L384.5 643.2M387.0 641.8L384.8 640.9M387.0 641.8L386.6 644.0M390.0 640.0L384.5 636.8M387.0 638.2L386.6 636.0M387.0 638.2L384.8 639.1'/%3E%3C/g%3E%3C/svg%3E");
-  background-repeat:repeat;
-  background-size:520px 900px;
-  animation:cy 12.5s linear infinite,a4 16.4s ease-in-out infinite alternate;
-}
-@keyframes cy {
-  to {
-    background-position:0 900px;
-  }
-}
-@keyframes a4 {
-  from {
-    left:-427px;
-  }
-  to {
-    left:-173px;
-  }
-}
-@keyframes fy {
-  to {
-    transform:translateY(1800px);
-  }
-}
-@keyframes a1 {
-  from {
-    left:-53px;
-  }
-  to {
-    left:53px;
-  }
-}
-@keyframes a2 {
-  from {
-    left:-87px;
-  }
-  to {
-    left:87px;
-  }
-}
-@keyframes a3 {
-  from {
-    left:-122px;
-  }
-  to {
-    left:122px;
-  }
-}
-@keyframes b1 {
-  from {
-    margin-left:-11px;
-  }
-  to {
-    margin-left:11px;
-  }
-}
-@keyframes b2 {
-  from {
-    margin-left:-17px;
-  }
-  to {
-    margin-left:17px;
-  }
-}
-@keyframes b3 {
-  from {
-    margin-left:-24px;
-  }
-  to {
-    margin-left:24px;
-  }
-}
+/* ========== 13. NATAL (luzes e chapéu) — neve removida ========== */
 .section-adbar::before {
   content:'';
   position:fixed;
@@ -2233,10 +2107,6 @@ body::after {
   }
 }
 @media(prefers-reduced-motion:reduce) {
-  html::before,
-  html::after,
-  body::before,
-  body::after,
   .js-head-main::before,
   .js-head-main::after,
   .head-logo-row::before,
@@ -3071,14 +2941,3 @@ footer.js-footer .footer-legal {
   footer.js-footer .icon-inline { fill: var(--couro); }
 }
 .powered-by-logo { display: none !important; }
-
-
-@media(prefers-reduced-motion:reduce) {
-  .js-head-main::before,
-  .js-head-main::after,
-  .head-logo-row::before,
-  .head-logo-row::after,
-  .section-adbar::after {
-    animation:none;
-  }
-}
