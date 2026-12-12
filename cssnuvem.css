@@ -1061,42 +1061,12 @@
 #single-product .free-shipping-message .text-accent {
   font-weight:700;
 }
-#single-product .js-product-variants .form-label {
-  font-size:13px;
-  margin-bottom:12px;
-}
-#single-product .btn-variant {
-  min-width:4px!important;
-  height:4px!important;
-  padding:0 4px!important;
-  margin:1px 2px 4px 0!important;
-  font-size:14px!important;
-  font-weight:700;
-  border-radius:8px!important;
-  background:#fff!important;
-  color:#222!important;
-}
-#single-product .btn-variant.selected,
-#single-product .btn-variant.selected:hover,
-#single-product .btn-variant.selected:focus,
-#single-product .btn-variant.selected:active {
-  background:linear-gradient(135deg,#d10119 0%,#ff3b52 100%)!important;
-  background-color:#d10119!important;
-  border-color:#d10119!important;
-  color:#fff!important;
-  box-shadow:0 0 0 3px rgba(209,1,25,.18)!important;
-}
-#single-product .btn-variant.selected * {
-  color:#fff!important;
-  opacity:1!important;
-}
-#single-product .btn-variant-no-stock {
-  opacity:.4;
-  text-decoration:line-through;
-}
-#single-product .js-insta-variation-label {
-  font-weight:800;
-}
+
+
+
+
+
+
 #single-product .form-quantity {
   border-radius:12px;
   background:#fff;
@@ -1192,10 +1162,7 @@
   background:#1c1c1c!important;
   color:#f1f1f1;
 }
-#single-product .btn-variant {
-  background:#1c1c1c!important;
-  color:#f1f1f1!important;
-}
+
 #single-product .form-quantity {
   background:#1c1c1c;
 }
@@ -1222,8 +1189,7 @@
   color:#f1f1f1;
 }
 #single-product .breadcrumbs,
-#single-product .breadcrumbs a,
-#single-product .form-label {
+#single-product .breadcrumbs a {
   color:#f1f1f1;
 }
 
@@ -1316,46 +1282,13 @@
   font-size:11px;
   font-weight:700;
 }
-#quickshop-modal .form-label {
-  margin-bottom:8px!important;
-  font-size:12px!important;
-  font-weight:600;
-  letter-spacing:.4px;
-  text-transform:uppercase;
-  color:#555;
-}
-#quickshop-modal .js-insta-variation-label {
-  color:#d10119;
-  font-weight:800;
-}
-#quickshop-modal .js-product-variants-group {
-  margin-bottom:0!important;
-}
-#quickshop-modal .btn-variant {
-  min-width:40px!important;
-  padding:6px 10px!important;
-  margin:0 6px 6px 0!important;
-  border:1.5px solid #d9d9d9!important;
-  border-radius:999px!important;
-  background:#fff!important;
-  color:#222!important;
-  font-size:13px!important;
-  font-weight:700!important;
-  transition:all .2s ease;
-}
-#quickshop-modal .btn-variant:hover {
-  border-color:#d10119!important;
-  transform:translateY(-2px);
-}
-#quickshop-modal .btn-variant.selected {
-  border-color:#d10119!important;
-  background:linear-gradient(135deg,#d10119,#ff3b52)!important;
-  color:#fff!important;
-  box-shadow:0 4px 12px rgba(209,1,25,.35)!important;
-}
-#quickshop-modal .btn-variant.selected * {
-  color:#fff!important;
-}
+
+
+
+
+
+
+
 #quickshop-modal #quickshop-form .row.mt-3 {
   display:flex!important;
   flex-wrap:nowrap!important;
@@ -2655,25 +2588,13 @@ footer.js-footer .powered-by-logo svg {
 }
 
 
-/* ---------- 5. Tamanho / variações ---------- */
-#quickshop-modal .form-label {
-	color: #b5b5b5;
-}
 
-#quickshop-modal .js-insta-variation-label {
-	color: #ff4d6d;
-}
 
-/* botões de tamanho (o selecionado continua vermelho) */
-#quickshop-modal .btn-variant {
-	background: #1c1c1c !important;
-	border: 1.5px solid #3a3a3a !important;
-	color: #f1f1f1 !important;
-}
 
-#quickshop-modal .btn-variant:hover {
-	border-color: #d10119 !important;
-}
+
+
+
+
 
 
 /* ---------- 6. Quantidade ---------- */
@@ -2736,18 +2657,11 @@ footer.js-footer .powered-by-logo svg {
 }
 
 
-/* ---------- 3. Tamanhos (botões maiores e mais bonitos) ---------- */
 
 
-#single-product .btn-variant:hover {
-	border-color: #d10119 !important;
-	transform: translateY(-2px);
-}
 
-/* o tamanho escolhido continua vermelho, com brilho */
-#single-product .btn-variant.selected {
-	box-shadow: 0 6px 16px rgba(209, 1, 25, .45) !important;
-}
+
+
 
 
 /* ---------- 4. Quantidade e estoque ---------- */
@@ -3091,23 +3005,13 @@ footer.js-footer .footer-legal {
 	color: #ffd3d9;
 }
 
-#quickshop-modal .form-label {
-	color: #b5b5b5;
-}
 
-#quickshop-modal .js-insta-variation-label {
-	color: #ff4d6d;
-}
 
-#quickshop-modal .btn-variant {
-	background: #1c1c1c !important;
-	border: 1.5px solid #3a3a3a !important;
-	color: #f1f1f1 !important;
-}
 
-#quickshop-modal .btn-variant:hover {
-	border-color: #d10119 !important;
-}
+
+
+
+
 
 #quickshop-modal .form-quantity {
 	background: #1c1c1c !important;
@@ -3145,14 +3049,9 @@ footer.js-footer .footer-legal {
 	color: #ff4d6d !important;
 }
 
-#single-product .btn-variant:hover {
-	border-color: #d10119 !important;
-	transform: translateY(-2px);
-}
 
-#single-product .btn-variant.selected {
-	box-shadow: 0 6px 16px rgba(209, 1, 25, .45) !important;
-}
+
+
 
 #single-product .form-quantity {
 	border: 1.5px solid #3a3a3a;
@@ -3196,99 +3095,33 @@ footer.js-footer .footer-legal {
 	}
 }
 
-.form-select-container {
-	position: relative;
-	border: none !important;
-	background: none !important;
-}
 
-.form-select-container .form-select-icon {
-	display: none !important;
-}
 
-select.js-variation-option {
-	appearance: none;
-	width: 100%;
-	height: 54px;
-	padding: 0 52px 0 18px;
-	border-radius: 14px;
-	border: 1.5px solid rgba(255, 255, 255, .12);
-	background: url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'14\' height=\'14\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'white\' stroke-width=\'3\' stroke-linecap=\'round\' stroke-linejoin=\'round\'%3E%3Cpolyline points=\'6 9 12 15 18 9\'/%3E%3C/svg%3E") no-repeat right 14px center/14px, linear-gradient(135deg, #e3193b, #ff3b5c) no-repeat right 8px center/30px 30px, linear-gradient(145deg, #2f2f33, #222225);
-	color: #fff;
-	font-family: inherit;
-	font-size: 16px;
-	font-weight: 700;
-	letter-spacing: .5px;
-	cursor: pointer;
-	box-shadow: 0 6px 16px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .06);
-	transition: border-color .25s, box-shadow .25s, transform .25s;
-}
 
-select.js-variation-option:hover {
-	border-color: #ff3b5c;
-	transform: translateY(-2px);
-	box-shadow: 0 10px 22px rgba(227, 25, 59, .25);
-}
 
-select.js-variation-option:focus {
-	outline: none;
-	border-color: #ff3b5c;
-	box-shadow: 0 0 0 4px rgba(255, 59, 92, .2), 0 10px 22px rgba(227, 25, 59, .3);
-}
 
-select.js-variation-option option {
-	background: #1e1e21;
-	color: #fff;
-	font-weight: 600;
-	padding: 10px;
-}
 
-select.js-variation-option option:checked {
-	background: #e3193b;
-	color: #fff;
-}
 
-select.js-variation-option option:disabled {
-	color: #666;
-}
 
-.form-group label, .js-product-variants label {
-	font-size: 13px;
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: 1.5px;
-	color: #ff3b5c;
-	margin-bottom: 8px;
-}
 
-.form-select-container svg, .form-select-container .form-select-icon, .form-select-container .icon-inline, select.js-variation-option~svg, select.js-variation-option~span, select.js-variation-option~div, select.js-variation-option~i {
-	display: none !important;
-}
 
-.js-product-variants {
-	display: grid !important;
-	grid-template-columns: repeat(2, 1fr);
-	gap: 14px;
-}
 
-.js-product-variants>* {
-	width: 100% !important;
-	max-width: 100% !important;
-	flex: none !important;
-	padding: 0 !important;
-	margin: 0 !important;
-}
 
-.js-product-variants select.js-variation-option {
-	height: 50px;
-	font-size: 15px;
-	padding: 0 46px 0 14px;
-	text-overflow: ellipsis;
-}
 
-.js-product-variants>*:only-child {
-	grid-column: 1/-1;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* ===== Modal "Adicionado ao carrinho" - estilo Frontera ===== */
 
 :root {
