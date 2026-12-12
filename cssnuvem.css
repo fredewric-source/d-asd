@@ -2941,3 +2941,540 @@ footer.js-footer .footer-legal {
   footer.js-footer .icon-inline { fill: var(--couro); }
 }
 .powered-by-logo { display: none !important; }
+#single-product .breadcrumbs, #single-product .free-shipping-message {
+	display: none !important;
+}
+
+#single-product .product-shipping-calculator::before {
+	content: "🚚  Receba seu pedido em 5 a 7 dias¯rete fixo de R$ 15 para todo o Brasil\A🎉 FRETE GRÁTIS acima de R$ 300";
+	display: block;
+	white-space: pre-line;
+	margin-bottom: 14px;
+	padding: 14px;
+	border: 1px solid #1f6f5c;
+	border-radius: 12px;
+	background: #10261f;
+	color: #8ff0cf;
+	font-size: 13px;
+	font-weight: 700;
+	line-height: 1.9;
+	text-align: left;
+}
+
+#btn-installments {
+	display: none !important;
+}
+
+#single-product .js-quantity>.font-small.text-center {
+	display: none !important;
+}
+
+#single-product .js-price-container::after {
+	display: none !important;
+}
+
+#single-product h1.js-product-name::before {
+	content: "❖ Pague no Pix e ganhe 5% OFF";
+	display: block;
+	width: fit-content;
+	margin: 0 0 12px;
+	padding: 6px 14px;
+	border-radius: 999px;
+	background: #3a1118;
+	border: 1px solid #7a1d2b;
+	color: #ffd3d9;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 1.4;
+	letter-spacing: 0;
+}
+
+.js-product-discount-container {
+	display: none !important;
+}
+
+.item-product .js-offer-label-private {
+	display: none !important;
+}
+
+.js-compare-price-display {
+	margin: 0 !important;
+	white-space: nowrap;
+}
+
+@media (max-width:767px) {
+	.js-compare-price-display {
+		font-size: .75em !important;
+	}
+}
+
+#product_form [data-nubesdk-slot="before_product_detail_add_to_cart"]::before {
+	content: "🛡️ Proteção do cliente";
+	display: block;
+	margin: 4px 0 4px;
+	color: #ffd98a;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 1.4;
+}
+
+#product_form [data-nubesdk-slot="before_product_detail_add_to_cart"]::after {
+	content: "✓ Devolução grátis\A✓ Pagamento seguro\A✓ Reembolso se der errado\A✓ Cancele se atrasar";
+	display: block;
+	white-space: pre-line;
+	margin: 0 0 12px;
+	color: rgba(255, 217, 138, .9);
+	font-size: 10px;
+	font-weight: 500;
+	line-height: 1.5;
+	column-count: 2;
+	column-gap: 10px;
+}
+
+#single-product .js-price-container {
+	display: flex !important;
+	flex-wrap: nowrap;
+	align-items: baseline;
+	gap: 8px;
+}
+
+#single-product #compare_price_display {
+	margin: 0 !important;
+	white-space: nowrap;
+}
+
+@media (max-width:767px) {
+	#single-product #compare_price_display {
+		font-size: .75em;
+	}
+}
+
+.modal-overlay {
+	background-color: rgba(0, 0, 0, .7) !important;
+}
+
+#quickshop-modal, #quickshop-modal .modal-body, #quickshop-modal .js-quickshop-modal-shell, #quickshop-modal .js-item-product {
+	background: #2a2a2a !important;
+	color: #f1f1f1;
+}
+
+#quickshop-modal .modal-body {
+	box-shadow: 0 20px 50px rgba(0, 0, 0, .6) !important;
+}
+
+#quickshop-modal .modal-floating-close svg, #quickshop-modal .modal-close svg {
+	background: #d10119;
+	fill: #fff !important;
+	color: #fff !important;
+}
+
+#quickshop-modal .quickshop-image-container {
+	background: linear-gradient(#1c1c1c, #1c1c1c) padding-box, linear-gradient(135deg, #d10119 0%, #ff5a6e 45%, #3a3a3a 100%) border-box !important;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, .4);
+}
+
+#quickshop-modal .js-item-name.h3 {
+	color: #f1f1f1 !important;
+}
+
+#quickshop-modal .js-price-display {
+	color: #ff4d6d !important;
+}
+
+#quickshop-modal .js-compare-price-display {
+	color: #8c8c8c !important;
+}
+
+#quickshop-modal .item-price-container::after {
+	background: #3a1118;
+	border-color: #7a1d2b;
+	color: #ffd3d9;
+}
+
+#quickshop-modal .form-label {
+	color: #b5b5b5;
+}
+
+#quickshop-modal .js-insta-variation-label {
+	color: #ff4d6d;
+}
+
+#quickshop-modal .btn-variant {
+	background: #1c1c1c !important;
+	border: 1.5px solid #3a3a3a !important;
+	color: #f1f1f1 !important;
+}
+
+#quickshop-modal .btn-variant:hover {
+	border-color: #d10119 !important;
+}
+
+#quickshop-modal .form-quantity {
+	background: #1c1c1c !important;
+	border: 1.5px solid #3a3a3a !important;
+}
+
+#quickshop-modal .form-quantity .form-control {
+	color: #fff !important;
+}
+
+#quickshop-modal .form-quantity-icon svg {
+	fill: #ff4d6d !important;
+}
+
+#single-product #price_display {
+	color: #ff4d6d !important;
+	text-shadow: 0 0 18px rgba(255, 77, 109, .35);
+}
+
+#single-product .js-compare-price-display {
+	color: #8c8c8c !important;
+}
+
+#single-product .product-installment-amount, #single-product .product-installment-value {
+	color: #ff8fa0;
+	font-weight: 800;
+}
+
+#single-product .js-product-discount-container .text-accent {
+	color: #ff4d6d !important;
+	font-weight: 800;
+}
+
+#single-product #btn-installments {
+	color: #ff4d6d !important;
+}
+
+#single-product .btn-variant:hover {
+	border-color: #d10119 !important;
+	transform: translateY(-2px);
+}
+
+#single-product .btn-variant.selected {
+	box-shadow: 0 6px 16px rgba(209, 1, 25, .45) !important;
+}
+
+#single-product .form-quantity {
+	border: 1.5px solid #3a3a3a;
+}
+
+#single-product .js-quantity+.font-small, #single-product .js-quantity .font-small {
+	color: #b5b5b5;
+}
+
+[data-store^="product-description-"] .user-content [style*="background: #fae8da"] {
+	background: #242424 !important;
+}
+
+[data-store^="product-description-"] .user-content [style*="#f2b8bf"] {
+	border-color: #3a3a3a !important;
+}
+
+[data-store^="product-description-"] .user-content [style*="color: #141414"] {
+	color: #f1f1f1 !important;
+}
+
+[data-store^="product-description-"] .user-content [style*="color: #6b5d54"] {
+	color: #b5b5b5 !important;
+}
+
+[data-store^="product-description-"] .user-content [style*="color: #d9001d"] {
+	color: #ff4d6d !important;
+}
+
+[data-store^="product-description-"] .user-content [style*="background: #141414"] {
+	border: 1.5px solid #3a3a3a;
+}
+
+@media screen and (max-width:767px) {
+	#product_form [data-nubesdk-slot="before_product_detail_add_to_cart"]::after {
+		content: "✓ Devolução grátis	✓ Reembolso se der errado\A✓ Pagamento seguro	✓ Cancele se atrasar" !important;
+		column-count: auto !important;
+		white-space: pre !important;
+		tab-size: 54;
+		text-align: left;
+	}
+}
+
+.form-select-container {
+	position: relative;
+	border: none !important;
+	background: none !important;
+}
+
+.form-select-container .form-select-icon {
+	display: none !important;
+}
+
+select.js-variation-option {
+	appearance: none;
+	width: 100%;
+	height: 54px;
+	padding: 0 52px 0 18px;
+	border-radius: 14px;
+	border: 1.5px solid rgba(255, 255, 255, .12);
+	background: url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'14\' height=\'14\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'white\' stroke-width=\'3\' stroke-linecap=\'round\' stroke-linejoin=\'round\'%3E%3Cpolyline points=\'6 9 12 15 18 9\'/%3E%3C/svg%3E") no-repeat right 14px center/14px, linear-gradient(135deg, #e3193b, #ff3b5c) no-repeat right 8px center/30px 30px, linear-gradient(145deg, #2f2f33, #222225);
+	color: #fff;
+	font-family: inherit;
+	font-size: 16px;
+	font-weight: 700;
+	letter-spacing: .5px;
+	cursor: pointer;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .06);
+	transition: border-color .25s, box-shadow .25s, transform .25s;
+}
+
+select.js-variation-option:hover {
+	border-color: #ff3b5c;
+	transform: translateY(-2px);
+	box-shadow: 0 10px 22px rgba(227, 25, 59, .25);
+}
+
+select.js-variation-option:focus {
+	outline: none;
+	border-color: #ff3b5c;
+	box-shadow: 0 0 0 4px rgba(255, 59, 92, .2), 0 10px 22px rgba(227, 25, 59, .3);
+}
+
+select.js-variation-option option {
+	background: #1e1e21;
+	color: #fff;
+	font-weight: 600;
+	padding: 10px;
+}
+
+select.js-variation-option option:checked {
+	background: #e3193b;
+	color: #fff;
+}
+
+select.js-variation-option option:disabled {
+	color: #666;
+}
+
+.form-group label, .js-product-variants label {
+	font-size: 13px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 1.5px;
+	color: #ff3b5c;
+	margin-bottom: 8px;
+}
+
+.form-select-container svg, .form-select-container .form-select-icon, .form-select-container .icon-inline, select.js-variation-option~svg, select.js-variation-option~span, select.js-variation-option~div, select.js-variation-option~i {
+	display: none !important;
+}
+
+.js-product-variants {
+	display: grid !important;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 14px;
+}
+
+.js-product-variants>* {
+	width: 100% !important;
+	max-width: 100% !important;
+	flex: none !important;
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+.js-product-variants select.js-variation-option {
+	height: 50px;
+	font-size: 15px;
+	padding: 0 46px 0 14px;
+	text-overflow: ellipsis;
+}
+
+.js-product-variants>*:only-child {
+	grid-column: 1/-1;
+}
+/* ===== Modal "Adicionado ao carrinho" - estilo Frontera ===== */
+
+:root {
+  --fr-bg: #232323;
+  --fr-bg-2: #2d2d2d;
+  --fr-black: #0b0b0b;
+  --fr-red: #c4122f;
+  --fr-pink: #ff4d6d;
+  --fr-pill-bg: #2a0d12;
+  --fr-pill-border: #7a1428;
+  --fr-text: #f2f2f2;
+  --fr-muted: #9a9a9a;
+}
+
+/* Caixa do modal */
+.modal#related-products-notification,
+div#related-products-notification.modal {
+  background: var(--fr-bg) !important;
+  color: var(--fr-text) !important;
+  border: 1px solid var(--fr-pill-border);
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -10px 40px rgba(196, 18, 47, 0.25);
+  overflow: hidden;
+}
+@media (min-width: 768px) {
+  div#related-products-notification.modal {
+    border-radius: 20px;
+  }
+}
+
+/* Cabeçalho */
+#related-products-notification .modal-header {
+  background: var(--fr-black) !important;
+  color: #fff !important;
+  border-bottom: 2px solid var(--fr-red);
+  padding: 14px 10px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+#related-products-notification .modal-header svg {
+  fill: var(--fr-pink) !important;
+}
+
+#related-products-notification .modal-body {
+  background: var(--fr-bg) !important;
+}
+
+/* Card do item adicionado */
+#related-products-notification .item {
+  background: var(--fr-bg-2);
+  border: 1px solid var(--fr-pill-border);
+  border-radius: 16px;
+}
+#related-products-notification .notification-img {
+  width: 80px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--fr-red);
+  background: #fff;
+}
+#related-products-notification .js-cart-notification-item-name {
+  color: #fff;
+  font-weight: 600;
+}
+#related-products-notification .js-cart-notification-item-variant-container,
+#related-products-notification .js-cart-notification-item-quantity,
+#related-products-notification .item-link,
+#related-products-notification .row.text-primary {
+  color: var(--fr-muted) !important;
+}
+
+/* Preço com destaque rosa */
+#related-products-notification .js-cart-notification-item-price {
+  color: var(--fr-pink);
+  font-weight: 800;
+  text-shadow: 0 0 12px rgba(255, 77, 109, 0.45);
+}
+
+/* Selo de desconto (pílula) */
+#related-products-notification .label-accent {
+  background: var(--fr-pill-bg) !important;
+  color: var(--fr-pink) !important;
+  border: 1px solid var(--fr-pill-border);
+  border-radius: 999px;
+}
+
+/* Total */
+#related-products-notification .js-cart-total {
+  color: var(--fr-pink) !important;
+  font-size: 1.15em;
+  text-shadow: 0 0 12px rgba(255, 77, 109, 0.45);
+}
+#related-products-notification .row.text-primary strong:first-child {
+  color: #fff;
+}
+
+/* Botão Ver carrinho (vence o verde do tema) */
+html body #related-products-notification a.btn.btn-primary,
+html body #related-products-notification a.btn.btn-primary:link,
+html body #related-products-notification a.btn.btn-primary:visited,
+html body #related-products-notification a[data-modal-url="modal-fullscreen-cart"] {
+  background: linear-gradient(135deg, #ff3d63 0%, #c4122f 100%) !important;
+  background-color: #c4122f !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+  padding: 14px 20px !important;
+  font-size: 1rem;
+  font-weight: 800 !important;
+  letter-spacing: 0.4px;
+  text-transform: none;
+  box-shadow: 0 8px 22px rgba(196, 18, 47, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+html body #related-products-notification a.btn.btn-primary:hover,
+html body #related-products-notification a.btn.btn-primary:active,
+html body #related-products-notification a.btn.btn-primary:focus {
+  background: linear-gradient(135deg, #ff5577 0%, #d81538 100%) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(255, 77, 109, 0.6) !important;
+}
+
+/* Texto do botão: "Ver carrinho" + ícone de seta */
+html body #related-products-notification a.btn.btn-primary::after {
+  content: " →";
+}
+
+/* Etiqueta BLACK FRIDAY nos cards: tom da marca */
+#related-products-notification .item-slide .label,
+#related-products-notification .item-slide [class*="label"] {
+  background: var(--fr-red) !important;
+  color: #fff !important;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+/* Cards do "Compre também" com fundo e respiro */
+#related-products-notification .item-slide .item-container,
+#related-products-notification .item-slide .js-item-container {
+  background: var(--fr-bg-2);
+  border: 1px solid var(--fr-pill-border);
+  border-radius: 16px;
+  padding-bottom: 8px;
+}
+#related-products-notification .item-slide .item-description {
+  padding: 8px 8px 0;
+}
+
+/* Linha de destaque entre o item e o "Compre também" */
+#related-products-notification .js-related-products-notification-container {
+  border-top: 1px dashed var(--fr-pill-border);
+  padding-top: 16px;
+  margin-top: 4px;
+}
+
+/* "Compre também" */
+#related-products-notification .products-section-title {
+  color: #fff;
+  font-weight: 700;
+  padding-left: 10px;
+  border-left: 4px solid var(--fr-red);
+}
+
+/* Cards dos produtos relacionados */
+#related-products-notification .item-slide .item-image {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--fr-pill-border);
+  background: #fff;
+}
+#related-products-notification .item-slide .item-name {
+  color: var(--fr-text);
+  font-size: 0.85rem;
+  opacity: 1;
+}
+#related-products-notification .item-slide .item-price {
+  color: var(--fr-pink) !important;
+  font-weight: 800;
+}
+
+/* Setas do carrossel */
+#related-products-notification .products-section-slider-control {
+  background: var(--fr-red);
+  color: #fff;
+  border-radius: 50%;
+}
+#related-products-notification .products-section-slider-control svg {
+  fill: #fff;
+}
