@@ -1,0 +1,255 @@
+/* =====================================================
+   MODO CLARO FRONTERA
+   Cole no FINAL do CSS atual. Para voltar ao escuro, apague este bloco.
+   ===================================================== */
+:root {
+  --fr-bg:#fef9f4;
+  --fr-bg-2:#fff;
+  --fr-black:#fff;
+  --fr-red:#d10119;
+  --fr-pink:#d10119;
+  --fr-pill-bg:#fff1f3;
+  --fr-pill-border:#ffd3d9;
+  --fr-text:#1a1a1a;
+  --fr-muted:#6b5d54;
+}
+
+/* ---------- Busca ---------- */
+.js-search-form .form-group {
+  background:linear-gradient(#fff,#fff)padding-box,linear-gradient(135deg,#d10119,#ff5a6e 45%,#ececec)border-box!important;
+  box-shadow:0 4px 14px rgba(209,1,25,.1)!important;
+}
+.js-search-form .search-input,
+.js-search-form input[type="search"],
+.js-search-form .form-control-ios { color:#1a1a1a!important; }
+.js-search-form .search-input::placeholder,
+.js-search-form input[type="search"]::placeholder { color:#777!important; }
+
+/* ---------- Menu (computador) ---------- */
+@media(min-width:768px) {
+  .js-menu-and-banners-row {
+    background:#fff!important;
+    box-shadow:0 6px 16px rgba(0,0,0,.08);
+  }
+  .js-menu-and-banners-row .nav-main-item .nav-list-link,
+  .js-menu-and-banners-row .nav-main-item .nav-list-link.selected { color:#1a1a1a!important; }
+  .js-menu-and-banners-row .nav-main-item:hover>.nav-list-link,
+  .js-menu-and-banners-row .nav-main-item .nav-list-link:hover { color:#fff!important; }
+  .js-menu-and-banners-row .nav-dropdown,
+  .js-menu-and-banners-row .nav-list-submenu {
+    background:#fff!important;
+    box-shadow:0 14px 30px rgba(0,0,0,.14)!important;
+  }
+  .js-menu-and-banners-row .nav-dropdown a,
+  .js-menu-and-banners-row .nav-list-submenu a { color:#1a1a1a!important; }
+  .js-menu-and-banners-row .nav-dropdown a:hover,
+  .js-menu-and-banners-row .nav-list-submenu a:hover {
+    background:#fff1f3!important;
+    color:#d10119!important;
+  }
+}
+
+/* ---------- Banners de informação ---------- */
+.section-informative-banners .js-informative-banners .card {
+  background-color:#fff!important;
+  background-image:linear-gradient(#e0001a,#e0001a),linear-gradient(#fff,#fff)!important;
+  box-shadow:0 6px 16px rgba(0,0,0,.08)!important;
+}
+.section-informative-banners .js-informative-banners .card::before { border-color:#f0c9cf; }
+.section-informative-banners .js-informative-banners .card::after { color:rgba(209,1,25,.07); }
+.section-informative-banners .js-informative-banners .card h3 { color:#1a1a1a!important; }
+.section-informative-banners .js-informative-banners .service-text { color:#6b5d54!important; }
+
+/* ---------- Cards de produto ---------- */
+.js-swiper-complementary .js-item-product,
+.js-related-products .js-item-product,
+.js-products-new-grid .js-item-product,
+.js-product-table .js-item-container,
+.js-products-featured-grid .js-item-container,
+#related-products .js-item-container {
+  background:linear-gradient(#fff,#fff)padding-box,linear-gradient(135deg,#d10119,#ff5a6e 45%,#ececec)border-box!important;
+}
+.js-swiper-complementary .js-item-product:hover,
+.js-related-products .js-item-product:hover,
+.js-products-new-grid .js-item-product:hover,
+.js-product-table .js-item-container:hover,
+.js-products-featured-grid .js-item-container:hover {
+  background:linear-gradient(#fff,#fff)padding-box,linear-gradient(135deg,#d10119,#d10119 60%,#ff5a6e)border-box!important;
+}
+.item-product .item-name,
+.item-product .item-name a,
+.item-product .js-item-name,
+.item-product [data-store^="product-item-name"] { color:#1a1a1a!important; }
+.item-product .js-price-display,
+.js-swiper-complementary .js-price-display,
+.js-related-products .js-price-display,
+.js-product-table .js-price-display,
+.js-products-featured-grid .js-price-display,
+.js-products-new-grid .js-price-display { color:#d10119!important; }
+.item-product .item-installments,
+.item-product .text-muted,
+.item-product .font-small { color:#666!important; }
+
+/* ---------- Página do produto ---------- */
+#single-product,
+#single-product.background-secondary {
+  background:#fef9f4!important;
+  color:#1a1a1a;
+}
+#single-product .product-slide .js-product-slide-link,
+#quickshop-modal .quickshop-image-container {
+  background:linear-gradient(#fff,#fff)padding-box,linear-gradient(135deg,#d10119,#ff5a6e 45%,#ececec)border-box!important;
+}
+#single-product .product-shipping-calculator,
+#single-product .radio-button-item {
+  background:#fff!important;
+  color:#1a1a1a;
+}
+#single-product .form-quantity { background:#fff; border-color:#e3e3e3; }
+#single-product .js-quantity-input { color:#1a1a1a!important; }
+#single-product .form-quantity svg,
+#single-product .form-quantity-icon,
+#single-product .form-quantity-icon svg { fill:#d10119!important; color:#d10119!important; }
+#single-product #price_display { color:#d10119!important; text-shadow:none; }
+#single-product .product-installment-amount,
+#single-product .product-installment-value { color:#d10119; }
+#single-product .js-last-product,
+#single-product h1.js-product-name::before {
+  background:#fff1f3;
+  border-color:#ffd3d9;
+  color:#8f0011;
+}
+/* aviso de frete (corrige também o "¯rete") */
+#single-product .product-shipping-calculator::before {
+  content:"🚚  Receba seu pedido em 5 a 7 dias\A Frete fixo de R$ 15 para todo o Brasil\A🎉 FRETE GRÁTIS acima de R$ 300";
+  background:#ecfaf5;
+  border-color:#9fd9c6;
+  color:#14604e;
+}
+#product_form [data-nubesdk-slot="before_product_detail_add_to_cart"]::before { color:#8a5a00; }
+#product_form [data-nubesdk-slot="before_product_detail_add_to_cart"]::after { color:#8a5a00; }
+
+/* descrição: devolve as cores originais do HTML */
+[data-store^="product-description-"] .user-content [style*="background: #fff5ee"] { background:#fff5ee!important; }
+[data-store^="product-description-"] .user-content [style*="background: #ffe9e6"] { background:#ffe9e6!important; }
+[data-store^="product-description-"] .user-content [style*="background: #fff;"] { background:#fff!important; }
+[data-store^="product-description-"] .user-content [style*="background: #fae8da"] { background:#fae8da!important; }
+[data-store^="product-description-"] .user-content [style*="color: #141414"] { color:#141414!important; }
+[data-store^="product-description-"] .user-content [style*="color: #6b5d54"] { color:#6b5d54!important; }
+[data-store^="product-description-"] .user-content [style*="color: #d9001d"] { color:#d9001d!important; }
+[data-store^="product-description-"] .user-content [style*="#f2b8bf"] { border-color:#f2b8bf!important; }
+
+/* ---------- Compra rápida ---------- */
+.modal-overlay { background-color:rgba(0,0,0,.5)!important; }
+#quickshop-modal,
+#quickshop-modal .modal-body,
+#quickshop-modal .js-quickshop-modal-shell,
+#quickshop-modal .js-item-product {
+  background:#fef9f4!important;
+  color:#1a1a1a;
+}
+#quickshop-modal .js-item-name.h3,
+#quickshop-modal .form-quantity .form-control { color:#1a1a1a!important; }
+#quickshop-modal .js-price-display { color:#d10119!important; }
+#quickshop-modal .form-quantity { background:#fff!important; border-color:#e3e3e3!important; }
+#quickshop-modal .item-price-container::after { background:#fff1f3; border-color:#ffd3d9; color:#8f0011; }
+
+/* ---------- Carrinho lateral e página do carrinho ---------- */
+#modal-cart,
+#modal-cart .modal-body { background:#fef9f4!important; color:#1a1a1a; }
+#shoppingCartPage,
+#shoppingCartPage .cart-total,
+#shoppingCartPage .btn-link,
+#shoppingCartPage .js-cart-item-unit-price { color:#1a1a1a; }
+#shoppingCartPage .background-secondary { background:#fef9f4!important; }
+#shoppingCartPage .page-header h1,
+#shoppingCartPage .breadcrumbs,
+#shoppingCartPage .breadcrumbs .crumb,
+#shoppingCartPage .breadcrumbs .separator { color:#1a1a1a!important; }
+#shoppingCartPage .cart-row.subtitle,
+#shoppingCartPage .cart-installments { color:#666; }
+
+:is(#modal-cart,#shoppingCartPage) .cart-item {
+  background:linear-gradient(#fff,#fff)padding-box,linear-gradient(135deg,#d10119,#ff5a6e 45%,#ececec)border-box!important;
+  box-shadow:0 4px 12px rgba(209,1,25,.08);
+}
+:is(#modal-cart,#shoppingCartPage) .cart-item-name { color:#1a1a1a!important; }
+:is(#modal-cart,#shoppingCartPage) .cart-item-name .font-small,
+:is(#modal-cart,#shoppingCartPage) .cart-item-delete .btn { background:#fff1f3!important; color:#d10119; }
+:is(#modal-cart,#shoppingCartPage) .cart-item-delete .btn:hover { background:#d10119!important; }
+:is(#modal-cart,#shoppingCartPage) .cart-item .form-quantity { background:#fff!important; border-color:#e3e3e3!important; }
+:is(#modal-cart,#shoppingCartPage) .cart-item .form-quantity .form-control { color:#1a1a1a!important; }
+:is(#modal-cart,#shoppingCartPage) .js-cart-item-subtotal,
+:is(#modal-cart,#shoppingCartPage) .cart-total-price { color:#d10119!important; }
+:is(#modal-cart,#shoppingCartPage) .cart-fulfillment-info,
+:is(#modal-cart,#shoppingCartPage) [data-store="coupon-input"],
+:is(#modal-cart,#shoppingCartPage) .cart-totals-container {
+  background:#fff;
+  border-color:#f3d9dd;
+  color:#1a1a1a;
+}
+#shoppingCartPage #cart-sticky-summary>.cart-totals-container { background:#fff; border-color:#f3d9dd; color:#1a1a1a; }
+#shoppingCartPage .cart-totals-container .cart-totals-container { background:transparent; }
+#modal-cart .radio-button-item,
+#shoppingCartPage .radio-button-item.card {
+  background:#fff!important;
+  border-color:#ececec!important;
+  color:#1a1a1a;
+}
+:is(#modal-cart,#shoppingCartPage) .form-control {
+  background:#fff!important;
+  border-color:#e3e3e3!important;
+  color:#1a1a1a!important;
+}
+:is(#modal-cart,#shoppingCartPage) .cart-subtotal,
+:is(#modal-cart,#shoppingCartPage) .cart-shipping-costs-container { color:#555!important; }
+:is(#modal-cart,#shoppingCartPage) .cart-total { border-top-color:#e3b4ba; color:#1a1a1a; }
+:is(#modal-cart,#shoppingCartPage) .cart-total-price::after { background:#fff1f3; border-color:#ffd3d9; color:#8f0011; }
+#modal-cart .js-modal-close.btn-link { color:#1a1a1a!important; }
+#modal-cart .js-empty-ajax-cart .alert,
+#shoppingCartPage .alert { background:#fff1f3; border-color:#ffd3d9; color:#8f0011; }
+#modal-cart .ship-free-rest-message,
+#modal-cart .progress-bar-title { color:#1a1a1a!important; }
+#modal-cart .js-ship-free-rest.progress-bar { background:#fff; box-shadow:0 6px 16px rgba(0,0,0,.08); }
+#modal-cart .bar-progress { background:#f3d9dd!important; }
+#modal-cart .modal-header {
+  background:#fff!important;
+  color:#1a1a1a!important;
+}
+
+/* ---------- Avisos "adicionado ao carrinho" ---------- */
+.notification-cart-container .notification.notification-cart {
+  background-color:#fff!important;
+  background-image:linear-gradient(#e0001a,#e0001a),linear-gradient(#fff,#fff)!important;
+  box-shadow:0 12px 30px rgba(0,0,0,.18),0 0 0 1px #ffd3d9!important;
+}
+.notification-cart .js-cart-notification-item-name,
+.notification-cart .js-cart-notification-item-variant-container,
+.notification-cart .js-cart-notification-item-quantity,
+.notification-cart .d-flex.align-items-center>span:nth-child(2) { color:#1a1a1a!important; }
+.notification-cart .js-cart-notification-item-price { color:#d10119!important; }
+.notification-cart .notification-close .notification-icon,
+.notification-cart .notification-close svg { fill:#1a1a1a!important; color:#1a1a1a!important; }
+#related-products-notification .modal-header,
+#related-products-notification .js-cart-notification-item-name,
+#related-products-notification .products-section-title,
+#related-products-notification .row.text-primary strong:first-child { color:#1a1a1a!important; }
+
+/* ---------- Rodapé ---------- */
+footer.js-footer {
+  --couro:#1a1a1a;
+  --cinza:#5f5552;
+  background:radial-gradient(ellipse at top,#ffe9ec 0,#fff 60%)!important;
+}
+footer.js-footer .font-small.text-uppercase { color:#1a1a1a!important; }
+footer.js-footer .footer-menu-link:hover { color:#d10119!important; }
+footer.js-footer .newsletter { background:#fff; box-shadow:0 0 28px rgba(217,16,47,.12); }
+footer.js-footer .newsletter .form-control {
+  background:#fff!important;
+  border-color:#e3c3c9!important;
+  color:#1a1a1a!important;
+}
+footer.js-footer .footer-legal { background:#f6eeea!important; }
+@media(max-width:767px) {
+  footer.js-footer .js-accordion-container { border-bottom-color:#f0dde0; }
+}
