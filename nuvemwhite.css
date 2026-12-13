@@ -3566,29 +3566,3 @@ footer.js-footer .footer-legal { background:#f6eeea!important; }
 @media(max-width:767px) {
   footer.js-footer .js-accordion-container { border-bottom-color:#f0dde0; }
 }
-Cole este CSS. Usei o mesmo tom `#191919` da sessão de categorias:
-
-```css
-/* fundo da barra do menu */
-.js-menu-and-banners-row {
-  background-color: #191919 !important;
-}
-
-/* links em branco */
-.js-menu-and-banners-row .nav-list-link {
-  color: #fff !important;
-}
-
-/* submenus (dropdown) */
-.js-menu-and-banners-row .desktop-dropdown,
-.js-menu-and-banners-row .desktop-list-subitems {
-  background-color: #191919 !important;
-}
-
-/* efeito ao passar o mouse */
-.js-menu-and-banners-row .nav-list-link:hover {
-  opacity: 0.7;
-}
-```
-
-Se quiser preto puro, troque `#191919` por `#000`. Este código vale só para o menu do computador, porque esse bloco fica oculto no celular.
