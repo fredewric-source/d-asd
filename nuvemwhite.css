@@ -2884,23 +2884,7 @@ footer.js-footer .footer-legal {
 }
 
 #single-product .js-price-container::after {
-	display: none !important;
-}
-
-#single-product h1.js-product-name::before {
-	content: "❖ Pague no Pix e ganhe 5% OFF";
-	display: block;
-	width: fit-content;
-	margin: 0 0 12px;
-	padding: 6px 14px;
-	border-radius: 999px;
-	background: #3a1118;
-	border: 1px solid #7a1d2b;
-	color: #ffd3d9;
-	font-size: 12px;
-	font-weight: 700;
-	line-height: 1.4;
-	letter-spacing: 0;
+	display:  !important;
 }
 
 .js-product-discount-container {
