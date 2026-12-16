@@ -876,9 +876,14 @@ html body section[data-store^="home-products"] .item-product .js-addtocart-place
   background: transparent !important;
 }
 .best-seller-sale-products-home .item-product .item {
-  height: auto !important;
+  height: 100% !important;
   min-height: 0 !important;
-  padding-bottom: 0 !important;
+  padding-bottom: 8px !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+.best-seller-sale-products-home .item-product .js-quickshop-or-stock-container {
+  margin-top: auto !important;
 }
 .best-seller-sale-products-home .js-item-image-padding {
   padding-bottom: 100% !important;
